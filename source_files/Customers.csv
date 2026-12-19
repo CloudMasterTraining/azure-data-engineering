@@ -1,0 +1,21 @@
+id,customer_name,city,admin_id,open date
+1,Coca Cola,Bucuresti,11,10/05/2020
+2,RDS,Bucuresti,12,10/06/2020
+3,Vodafone,Bucuresti,13,10/07/2020
+4,Orange,Bucuresti,14,10/08/2020
+5,Data Training,Timisoara,15,10/09/2020
+6,Trade CO,Timisoara,16,11/05/2021
+7,Arnia,Timisoara,17,11/06/2021
+8,Euromaster,Iasi,18,11/07/2021
+9,Michelin,Iasi,19,11/08/2021
+10,NOD,Iasi,20,11/09/2021
+11,Popescu Maria,Bucuresti,,10/05/2020
+12,Avram Mihai,Bucuresti,,10/06/2020
+13,Ionescu Andreea,Bucuresti,,10/07/2020
+14,Pop Mihaela,Bucuresti,,10/08/2020
+15,Popescu Mihaela,Timisoara,,10/09/2020
+16,Popescu Anca,Timisoara,,11/05/2021
+17,Bujor Andrei,Timisoara,,11/06/2021
+18,Ailincai Andrei,Iasi,,11/07/2021
+19,Fincu Vlad,Iasi,,11/08/2021
+20,Pop Ion,Iasi,,11/09/2021
